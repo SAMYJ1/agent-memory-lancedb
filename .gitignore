@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+.agent-memory-build/
+coverage/
+tmp/
+*.log
+.env
+.omc/

@@ -1,0 +1,10 @@
+{
+  "name": "@agent-memory/core",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    "./scope": "./src/scope.js",
+    "./store": "./src/store.js",
+    "./retriever": "./src/retriever.js"
+  }
+}

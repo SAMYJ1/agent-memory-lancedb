@@ -1,0 +1,12 @@
+{
+  "name": "@agent-memory/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "agent-memory": "./src/cli.js"
+  },
+  "exports": {
+    "./config": "./src/config.js",
+    "./contracts": "./src/contracts.js"
+  }
+}

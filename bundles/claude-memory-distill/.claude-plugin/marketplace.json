@@ -1,0 +1,26 @@
+{
+  "name": "memory-distill",
+  "owner": {
+    "name": "Local User",
+    "email": "local@example.invalid"
+  },
+  "plugins": [
+    {
+      "name": "memory-distill",
+      "description": "Claude Code stop-hook bundle for shared long-term memory distillation.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Local User",
+        "email": "local@example.invalid"
+      },
+      "source": "./",
+      "category": "productivity",
+      "tags": [
+        "memory",
+        "preferences",
+        "shared-memory",
+        "agent-memory"
+      ]
+    }
+  ]
+}

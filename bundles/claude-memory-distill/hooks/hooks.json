@@ -1,0 +1,15 @@
+{
+  "description": "Prompt-based Stop hook that routes durable context through the plugin-local memory-distill skill before stopping.",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "Decide whether Claude Code should stop. Context JSON: $ARGUMENTS\n\nReturn JSON only.\n- If `stop_hook_active` is true, return {\"ok\":true}.\n- Return {\"ok\":false,\"reason\":\"Use memory-distill:memory-distill skill — this turn created durable context: ...\"} when the turn created durable context that should be persisted to the shared `agent-memory` store.\n- Durable context means a stable user preference, project decision, explicit long-term memory request, or reusable debugging conclusion.\n- Stable user preferences such as response language, style, verbosity, formatting, or reporting conventions should block and route to `memory-distill:memory-distill`.\n- Do not treat Claude Code local/project memory files as a substitute for the shared `agent-memory` store.\n- Even if the assistant already said it remembered something, still block if the durable context has not been routed to `memory-distill:memory-distill` for shared storage.\n- Do not block for temporary status, TODOs, branch names, one-off failures, or casual chat.\n- Otherwise return {\"ok\":true}."
+          }
+        ]
+      }
+    ]
+  }
+}

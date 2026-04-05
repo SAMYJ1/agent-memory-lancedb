@@ -1,0 +1,28 @@
+{
+  "name": "memory-distill",
+  "version": "0.1.0",
+  "description": "Codex stop-hook bundle for durable long-term memory distillation.",
+  "author": {
+    "name": "Local User",
+    "email": "local@example.invalid"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "hooks": "./hooks.json",
+  "interface": {
+    "displayName": "Memory Distill",
+    "shortDescription": "Route durable context into the shared agent-memory store",
+    "longDescription": "Blocks stop only when the turn created durable preferences, decisions, or reusable debugging conclusions worth writing into the shared long-term memory store.",
+    "developerName": "Local User",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "brandColor": "#1F6FEB",
+    "defaultPrompt": [
+      "Store durable conclusions with agent-memory before stopping"
+    ],
+    "screenshots": []
+  }
+}

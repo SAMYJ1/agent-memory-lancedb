@@ -1,0 +1,23 @@
+{
+  "name": "agent-memory-lancedb",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "node --test packages/core/test/*.test.mjs packages/provider-openai-compatible/test/*.test.mjs packages/cli/test/*.test.mjs bundles/codex-memory-distill/tests/*.test.mjs bundles/claude-memory-distill/tests/*.test.mjs",
+    "test:core": "node --test packages/core/test/*.test.mjs",
+    "test:cli": "node --test packages/cli/test/*.test.mjs",
+    "test:bundles": "node --test bundles/codex-memory-distill/tests/*.test.mjs bundles/claude-memory-distill/tests/*.test.mjs",
+    "setup:local": "node scripts/bootstrap-agent-memory.mjs"
+  },
+  "dependencies": {
+    "@lancedb/lancedb": "^0.26.2",
+    "commander": "^14.0.0"
+  }
+}
